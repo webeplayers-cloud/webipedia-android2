@@ -1,0 +1,15 @@
+ERROR DETECTED
+==============
+kotlin-stdlib:1.8.22
+kotlin-stdlib-jdk7:1.6.21
+kotlin-stdlib-jdk8:1.6.21
+
+FIX
+===
+Align Kotlin standard-library variants to 1.8.22 and remove explicit old
+jdk7/jdk8 1.6.21 dependencies.
+
+VERIFICATION
+============
+gradle clean
+gradle assembleRelease --no-daemon

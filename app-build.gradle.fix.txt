@@ -1,0 +1,11 @@
+# REMOVE these old dependencies if present:
+#
+# implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.6.21"
+# implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.6.21"
+#
+# If kotlin-stdlib is explicitly declared, use the same version as the
+# Kotlin Gradle Plugin, for example:
+#
+# implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.22"
+#
+# Do not add kotlin-stdlib-jdk7/jdk8 1.6.21 back into the project.
